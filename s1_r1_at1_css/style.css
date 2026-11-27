@@ -1,0 +1,25 @@
+.cabecalho {
+    background-color: blue;
+    text-align: center;
+    color: beige;
+    padding: 12px;
+    font-size: 20px;
+}
+
+.h2 {
+    color: blue;
+    text-align: center;
+    background-color: beige;
+    padding: 12px;
+    font-size: 20px;
+}
+
+.h3 {
+    background: linear-gradient(to right, blue, rgb(154, 154, 234));
+    text-align: center;
+
+}
+
+.p{
+    text-align: center;
+}

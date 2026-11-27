@@ -1,0 +1,28 @@
+.cabecalho {
+    background: linear-gradient(#003366, #0055a5);
+    color: white;
+}
+
+.banner {
+    background: linear-gradient(red, green, blue);
+}
+
+.botao {
+    background: linear-gradient(#004085, blue, rgb(137, 137, 241));
+    width: 75px;
+    padding: 12px;
+}
+
+.card {
+    background: linear-gradient(TO right,gray, white);
+    width: 75px;
+    /* Ele deixa menos largo*/
+    padding: 12px;
+    /* Espaço interno */
+    font-size: 10px;
+    /* Texto menos também */
+}
+
+.rodape{
+    background: linear-gradient(to bottom, green, gray);
+}

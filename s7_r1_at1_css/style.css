@@ -1,0 +1,13 @@
+.paragrafo {
+max-width: 1200px;
+    margin: 0 auto;
+
+    /* Número de colunas padrão */
+    column-count: 3;
+
+    /*Espaçamento entre as colunas */
+    column-gap: 30px;
+
+    /* Responsividade automática para telas menores */
+    column-width: 280px;
+}
